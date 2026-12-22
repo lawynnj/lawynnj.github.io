@@ -62,7 +62,8 @@ h3 { font-size: clamp(1.2rem, 1.7vw, 1.4rem); font-weight: 600; }
 .numbers dt { color: var(--soft); font-size: 0.94rem; line-height: 1.35; }
 .numbers dd { margin: 0; color: var(--accent); font-size: 2rem; font-weight: 600; letter-spacing: -0.025em; line-height: 1.25; }
 .numbers a { color: inherit; }
-.stack { margin: 24px 0 0; line-height: 1.45; }
+.hero .stack-title { margin: 28px 0 0; padding: 0; border: 0; font-size: 1.12rem; }
+.stack { margin: 6px 0 0; line-height: 1.45; }
 .stack div { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); }
 .stack dt { color: var(--soft); }
 .stack dd { margin: 0; }
@@ -169,17 +170,19 @@ figcaption { color: var(--soft); font-size: 0.94rem; margin-top: 10px; }
 }
 @media (max-width: 600px) {
   /* The opening fills a phone's first screen below the 74px header, so the rest starts on scroll. */
-  .hero { padding-top: 24px; }
+  .hero { --top: clamp(8px, 8svh - 46px, 24px); padding-top: var(--top); }
   .opening {
-    --gap: clamp(16px, 10svh - 50px, 36px); /* taller phones get more space between the parts */
-    display: flex; flex-direction: column; min-height: calc(100svh - 74px - 24px); padding-bottom: 12px;
+    --gap: clamp(12px, 10svh - 54px, 36px); /* taller phones get more space between the parts */
+    display: flex; flex-direction: column; min-height: calc(100svh - 74px - var(--top)); padding-bottom: 12px;
   }
   .opening h1 { font-size: clamp(1.7rem, 8.6vw, 2.6rem); }
   .opening h1 + p { font-size: clamp(1.06rem, 4.6vw, 1.25rem); margin-top: var(--gap); }
-  .numbers { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 14px 12px; margin-top: calc(var(--gap) + 4px); }
+  .numbers { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 14px clamp(16px, 10vw - 16px, 32px); margin-top: calc(var(--gap) + 4px); }
+  .numbers dt { font-size: clamp(0.8rem, 3.7vw, 0.94rem); }
   .numbers dd { font-size: clamp(1.35rem, 6.9vw, 1.75rem); }
-  .stack { font-size: 0.94rem; margin-top: var(--gap); }
+  .hero .stack-title { margin-top: var(--gap); }
+  .stack { font-size: 0.94rem; }
   .hero .actions { margin-top: var(--gap); }
-  .cue { margin-top: auto; padding-top: 8px; }
-  .hero h2 { margin-top: 0; }
+  .cue { margin-top: 14px; }
+  .hero #checks { margin-top: 0; }
 }
