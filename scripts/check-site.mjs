@@ -9,7 +9,8 @@ const files = fs
   .readdirSync(OUT, { recursive: true, withFileTypes: true })
   .filter((entry) => entry.isFile())
   .map((entry) => path.join(entry.parentPath, entry.name));
-const pages = files.filter((file) => file.endsWith(".html"));
+// Google's site verification file is one line of text, not a page.
+const pages = files.filter((file) => file.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(path.basename(file)));
 
 const attr = (tag, name) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
 

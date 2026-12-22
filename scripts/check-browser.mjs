@@ -31,7 +31,8 @@ const origin = `http://127.0.0.1:${server.address().port}`;
 
 const pages = fs
   .readdirSync(OUT, { recursive: true })
-  .filter((file) => file.endsWith(".html"))
+  // Google's site verification file is one line of text, not a page.
+  .filter((file) => file.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(path.basename(file)))
   .map((file) => `/${file.split(path.sep).join("/")}`);
 const problems = [];
 const browser = await chromium.launch();
