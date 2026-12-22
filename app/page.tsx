@@ -45,6 +45,7 @@ export default function Home() {
             <div><dt><a href="https://www.super.com/guides/about/">Super.com users</a></dt><dd>30M+</dd></div>
             <div><dt><a href="https://thelogic.co/briefing/super-com-lands-us65m-financing-at-us1-2b-valuation-for-savings-app/">Super.com revenue, 2025</a></dt><dd>US$200M+</dd></div>
           </dl>
+          <h2 className="stack-title">Skills</h2>
           <dl className="stack">
             <div><dt>AI</dt><dd>AI agents, LLM evals, MCP</dd></div>
             <div><dt>Product</dt><dd>TypeScript, React, A/B testing</dd></div>
@@ -116,7 +117,7 @@ export default function Home() {
       </section>
 
       <section className="band tools" aria-labelledby="skills">
-        <h2 id="skills">Skills</h2>
+        <h2 id="skills">All skills</h2>
         <dl>
           <div><dt>AI</dt><dd>AI agents, <Link href="/works/rehearsal-room">LLM evals</Link>, LLM APIs, prompt engineering, MCP, Claude Code</dd></div>
           <div><dt>Product</dt><dd>TypeScript, React, A/B testing, Playwright</dd></div>
