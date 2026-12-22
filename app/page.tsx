@@ -1,41 +1,120 @@
 import Link from "next/link";
 import { SiteCompare } from "@/components/compare";
-import { Deal } from "@/components/deal";
-import { WorkList } from "@/components/work-list";
+import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import { getWork } from "@/lib/work";
 
+export const metadata = pageMetadata({ description: site.description, path: "/" });
+
+const profile = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  mainEntity: {
+    "@type": "Person",
+    name: site.name,
+    url: site.url,
+    image: `${site.url}/images/lawynn-jana.webp`,
+    jobTitle: "Senior Software Engineer and Tech Lead",
+    worksFor: { "@type": "Organization", name: "Super.com", url: "https://www.super.com" },
+    address: { "@type": "PostalAddress", addressLocality: "Toronto", addressRegion: "Ontario", addressCountry: "CA" },
+    knowsAbout: [
+      "AI agents", "Evals", "MCP", "Claude Code", "Python", "TypeScript", "React", "FastAPI", "Postgres",
+      "Kafka", "Airflow", "AWS", "Kubernetes", "Docker", "CI/CD", "Datadog",
+    ],
+    sameAs: [site.linkedin, site.github],
+  },
+};
+
 export default function Home() {
-  const work = getWork();
-  const ai = work.filter((item) => item.kind === "ai");
-  const earlier = work.filter((item) => item.kind === "earlier");
+  const ai = getWork().filter((item) => item.kind === "ai");
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profile) }} />
       <section className="hero band">
-        <div>
-          <h1>I’m Lawynn, a <span className="nowrap">full-stack</span> engineer who builds with AI.</h1>
+        <div className="opening">
+          <h1>I’m Lawynn Jana, a senior software engineer and tech lead who builds with AI.</h1>
           <p>
-            I write the spec, hand the work to coding agents, and build the checks that tell me
-            whether to trust what comes back. I’m in Toronto.
+            I lead the platform team behind <strong>Super.com</strong>’s biggest fintech product.
+            We own <strong>KYC, fraud and money movement</strong>.
           </p>
+          <dl className="numbers">
+            <div><dt>years, 5 at Super.com</dt><dd>10+</dd></div>
+            <div><dt>engineers led</dt><dd>4+</dd></div>
+            <div><dt><a href="https://www.super.com/guides/about/">Super.com users</a></dt><dd>30M+</dd></div>
+            <div><dt><a href="https://thelogic.co/briefing/super-com-lands-us65m-financing-at-us1-2b-valuation-for-savings-app/">Super.com revenue, 2025</a></dt><dd>US$200M+</dd></div>
+          </dl>
+          <p className="stack">Python, TypeScript, React, AWS, AI agents, MCP</p>
           <p className="actions">
-            <a className="button" href={`mailto:${site.email}`}>Email me</a>
-            <a href={site.linkedin}>LinkedIn</a>
+            <a className="button quiet" href={site.linkedin}>LinkedIn</a>
             <a href={site.github}>GitHub</a>
           </p>
+          <p className="cue"><a href="#checks">See how I check AI’s work</a></p>
         </div>
-        <div>
-          <Deal />
-          <p className="note">
-            Real cards from <Link href="/works/impostor-word-game">Impostor</Link>, my party game. The hard part was
-            telling a language model what makes a hint fair.
-          </p>
-        </div>
+        <h2 id="checks">How I check AI’s work</h2>
+        <dl className="facts">
+          <div>
+            <dt>Checks before every release</dt>
+            <dd>An AI agent rebuilt <Link href="/works/this-site">this site</Link>. A script stops a change from going live if it has broken internal links, missing alt text or leftover drafts.</dd>
+          </div>
+          <div>
+            <dt>Test runs without people</dt>
+            <dd><Link href="/works/rehearsal-room">Rehearsal Room</Link> can run a whole AI meeting on its own and record what happened, so problems show up before a person tries it.</dd>
+          </div>
+          <div>
+            <dt>Rules with failed examples</dt>
+            <dd>For <Link href="/works/impostor-word-game">Impostor</Link>, I wrote down what makes a hint fair, with bad examples and the reason each one fails.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section className="band history" aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <ul className="rows">
+          <li>
+            <h3>Super.com</h3>
+            <div>
+              <ul className="roles">
+                <li><strong>Senior Software Engineer, Eng Lead 2</strong> <span>2026 to now</span></li>
+                <li>Senior Software Engineer, Eng Lead <span>2024 to 2026</span></li>
+                <li>Senior Software Engineer <span>2023 to 2024</span></li>
+                <li>Software Engineer <span>2021 to 2023</span></li>
+              </ul>
+              <p>
+                I set the technical direction for 4+ engineers and work directly with our product
+                manager on priorities, scope and the roadmap.
+              </p>
+              <p className="company">
+                The company’s revenue grew more than 50% in 2025, and it is{" "}
+                <a href="https://www.theglobeandmail.com/business/article-supercom-hits-12-billion-valuation-tpg-financing/">valued at US$1.2B</a>.
+              </p>
+            </div>
+            <p className="meta">2021 to now</p>
+          </li>
+          <li>
+            <h3>VerticalScope</h3>
+            <p><strong>Software Engineer</strong><br />An online communities company.</p>
+            <p className="meta">2020 to 2021</p>
+          </li>
+          <li>
+            <h3>The Globe and Mail</h3>
+            <p><strong>Software Developer</strong><br />A national newspaper.</p>
+            <p className="meta">2018 to 2020</p>
+          </li>
+          <li>
+            <h3>Discernica Systems</h3>
+            <p><strong>Software Engineer</strong><br />A consultancy building software for real estate and accounting businesses.</p>
+            <p className="meta">2016 to 2018</p>
+          </li>
+        </ul>
       </section>
 
       <section className="band" aria-labelledby="ai-work">
         <h2 id="ai-work">Work with AI</h2>
+        <p className="intro">
+          My own projects. I write the spec, hand the work to coding agents, and build the checks
+          that tell me whether to trust what comes back.
+        </p>
         {ai.map((item) => (
           <article className="feature" key={item.slug}>
             <div>
@@ -44,18 +123,24 @@ export default function Home() {
               <p className="meta">{item.stack.join(", ")}</p>
               <p className="actions">
                 <Link className="button" href={`/works/${item.slug}`} aria-label={`Read the case study: ${item.title}`}>Read the case study</Link>
-                {item.demo && <a href={item.demo}>Play it</a>}
+                {item.demo && <a className="button quiet" href={item.demo}>{item.demoLabel}</a>}
                 {item.source && <a href={item.source} aria-label={`Code for ${item.title}`}>Code</a>}
               </p>
             </div>
             <FeatureArt slug={item.slug} />
           </article>
         ))}
+        <p><Link href="/works">All work</Link>, including projects from before coding agents.</p>
       </section>
 
-      <section className="band grey" aria-labelledby="earlier">
-        <h2 id="earlier">Before coding agents</h2>
-        <WorkList heading="h3" work={earlier} />
+      <section className="band tools" aria-labelledby="tools">
+        <h2 id="tools">What I work with</h2>
+        <dl>
+          <div><dt>AI</dt><dd>AI agents, evals, MCP, Claude Code, Herdr</dd></div>
+          <div><dt>Languages and front end</dt><dd>Python, TypeScript, React</dd></div>
+          <div><dt>Back end and data</dt><dd>FastAPI, Postgres, Kafka, Airflow, microservices</dd></div>
+          <div><dt>Cloud and delivery</dt><dd>AWS, Kubernetes, Docker, CI/CD, Datadog</dd></div>
+        </dl>
       </section>
     </>
   );
@@ -63,6 +148,15 @@ export default function Home() {
 
 function FeatureArt({ slug }: { slug: string }) {
   if (slug === "this-site") return <SiteCompare />;
+  if (slug === "rehearsal-room")
+    return (
+      <div className="window">
+        <div className="people">
+          <img src="/images/work/rehearsal-room/call.webp" alt="Four AI attendees on a video call. Chris is speaking and Tariq has a hand up." width={1600} height={1039} />
+        </div>
+        <p><span>Chris Morgan</span> Sorry to interrupt, how does this compare to last quarter?</p>
+      </div>
+    );
   if (slug === "impostor-word-game")
     return (
       <div className="phones">

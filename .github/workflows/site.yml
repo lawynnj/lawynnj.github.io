@@ -21,6 +21,8 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
       - run: npm run check
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run check:browser
       - if: github.event_name == 'push'
         uses: actions/upload-artifact@v7
         with:

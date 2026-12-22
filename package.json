@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "node scripts/check-site.mjs"
+    "check": "node scripts/check-site.mjs",
+    "check:browser": "node scripts/check-browser.mjs"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
@@ -19,6 +20,8 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "playwright": "1.63.0",
     "typescript": "^5.9.3"
   }
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteCompare } from "@/components/compare";
+import { pageMetadata } from "@/lib/metadata";
 import { formatDate, getWork } from "@/lib/work";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -19,7 +20,7 @@ async function find(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { title, summary, slug } = await find(params);
-  return { title, description: summary, alternates: { canonical: `/works/${slug}` } };
+  return pageMetadata({ title, description: summary, path: `/works/${slug}` });
 }
 
 export default async function CaseStudy({ params }: Props) {
@@ -32,13 +33,13 @@ export default async function CaseStudy({ params }: Props) {
         <p className="lead">{item.summary}</p>
         <p className="meta">{formatDate(item.date)}. {item.stack.join(", ")}.</p>
         <p className="actions">
-          {item.demo && <a className="button" href={item.demo}>Try it</a>}
+          {item.demo && <a className="button" href={item.demo}>{item.demoLabel}</a>}
           {item.source && <a href={item.source}>Code</a>}
         </p>
       </header>
       {item.slug === "this-site" && <SiteCompare />}
       <div className="prose" dangerouslySetInnerHTML={{ __html: item.html }} />
-      <p><Link href="/works">All work</Link></p>
+      <p className="actions"><Link href="/works">All work</Link></p>
     </article>
   );
 }
