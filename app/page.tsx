@@ -18,8 +18,9 @@ const profile = {
     worksFor: { "@type": "Organization", name: "Super.com", url: "https://www.super.com" },
     address: { "@type": "PostalAddress", addressLocality: "Toronto", addressRegion: "Ontario", addressCountry: "CA" },
     knowsAbout: [
-      "AI agents", "Evals", "MCP", "Claude Code", "Python", "TypeScript", "React", "FastAPI", "Postgres",
-      "Kafka", "Airflow", "AWS", "Kubernetes", "Docker", "CI/CD", "Datadog",
+      "AI agents", "LLM evals", "LLM APIs", "Prompt engineering", "MCP", "Claude Code", "Python", "TypeScript",
+      "React", "A/B testing", "Playwright", "FastAPI", "REST API design", "Postgres", "Redis", "Kafka",
+      "Airflow", "AWS", "Kubernetes", "Docker", "CI/CD", "Datadog",
     ],
     sameAs: [site.linkedin, site.github],
   },
@@ -44,7 +45,12 @@ export default function Home() {
             <div><dt><a href="https://www.super.com/guides/about/">Super.com users</a></dt><dd>30M+</dd></div>
             <div><dt><a href="https://thelogic.co/briefing/super-com-lands-us65m-financing-at-us1-2b-valuation-for-savings-app/">Super.com revenue, 2025</a></dt><dd>US$200M+</dd></div>
           </dl>
-          <p className="stack">Python, TypeScript, React, AWS, AI agents, MCP</p>
+          <dl className="stack">
+            <div><dt>AI</dt><dd>AI agents, LLM evals, MCP</dd></div>
+            <div><dt>Product</dt><dd>TypeScript, React, A/B testing</dd></div>
+            <div><dt>Backend</dt><dd>Python, FastAPI, Postgres</dd></div>
+            <div><dt>Platform</dt><dd>AWS, Kubernetes, Docker</dd></div>
+          </dl>
           <p className="actions">
             <a className="button quiet" href={site.linkedin}>LinkedIn</a>
             <a href={site.github}>GitHub</a>
@@ -109,6 +115,16 @@ export default function Home() {
         </ul>
       </section>
 
+      <section className="band tools" aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <dl>
+          <div><dt>AI</dt><dd>AI agents, <Link href="/works/rehearsal-room">LLM evals</Link>, LLM APIs, prompt engineering, MCP, Claude Code</dd></div>
+          <div><dt>Product</dt><dd>TypeScript, React, A/B testing, Playwright</dd></div>
+          <div><dt>Backend</dt><dd>Python, FastAPI, REST API design, Postgres, Redis, Kafka, Airflow, microservices</dd></div>
+          <div><dt>Platform</dt><dd>AWS, Kubernetes, Docker, CI/CD, observability with Datadog</dd></div>
+        </dl>
+      </section>
+
       <section className="band" aria-labelledby="ai-work">
         <h2 id="ai-work">Work with AI</h2>
         <p className="intro">
@@ -131,16 +147,6 @@ export default function Home() {
           </article>
         ))}
         <p><Link href="/works">All work</Link>, including projects from before coding agents.</p>
-      </section>
-
-      <section className="band tools" aria-labelledby="tools">
-        <h2 id="tools">What I work with</h2>
-        <dl>
-          <div><dt>AI</dt><dd>AI agents, evals, MCP, Claude Code, Herdr</dd></div>
-          <div><dt>Languages and front end</dt><dd>Python, TypeScript, React</dd></div>
-          <div><dt>Back end and data</dt><dd>FastAPI, Postgres, Kafka, Airflow, microservices</dd></div>
-          <div><dt>Cloud and delivery</dt><dd>AWS, Kubernetes, Docker, CI/CD, Datadog</dd></div>
-        </dl>
       </section>
     </>
   );

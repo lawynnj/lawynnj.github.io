@@ -62,7 +62,10 @@ h3 { font-size: clamp(1.2rem, 1.7vw, 1.4rem); font-weight: 600; }
 .numbers dt { color: var(--soft); font-size: 0.94rem; line-height: 1.35; }
 .numbers dd { margin: 0; color: var(--accent); font-size: 2rem; font-weight: 600; letter-spacing: -0.025em; line-height: 1.25; }
 .numbers a { color: inherit; }
-.stack { margin: 24px 0 0; }
+.stack { margin: 24px 0 0; line-height: 1.45; }
+.stack div { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); }
+.stack dt { color: var(--soft); }
+.stack dd { margin: 0; }
 .cue { margin: 16px 0 0; }
 .cue a { display: inline-block; padding-block: 9px; color: var(--soft); text-decoration: none; }
 .cue a::after { content: " \2193" / ""; }
@@ -94,9 +97,9 @@ h3 { font-size: clamp(1.2rem, 1.7vw, 1.4rem); font-weight: 600; }
 .roles { list-style: none; padding: 0; margin: -3px 0 14px; }
 .roles li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding-block: 3px; }
 .roles span { order: -1; color: var(--soft); }
-.tools { padding-top: 0; }
+.tools { padding-bottom: 0; }
 .tools dl { margin: 20px 0 0; }
-.tools dl div { display: grid; grid-template-columns: 13em minmax(0, 1fr); gap: 4px 24px; padding-block: 14px; border-top: 1px solid var(--line); }
+.tools dl div { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 4px 24px; padding-block: 14px; border-top: 1px solid var(--line); }
 .tools dt { color: var(--soft); }
 .tools dd { margin: 0; }
 .intro { max-width: 36em; color: var(--soft); margin: 12px 0 0; }
