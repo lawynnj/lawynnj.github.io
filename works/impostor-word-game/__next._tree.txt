@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/2kapeeeub9uf0.css","style"]
+:HL["/_next/static/chunks/290j9rjodejyd.css","style"]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"impostor-word-game","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"works","h":262240,"c":"$Q2"}]]
-0:{"b":"54KKeZwmBak940qCT5qQK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"mmZXSrMyZqN9dbjsuVG8j","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
