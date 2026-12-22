@@ -93,6 +93,16 @@ h3 { font-size: clamp(1.2rem, 1.7vw, 1.4rem); font-weight: 600; }
 }
 .hero h2 { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--line); }
 .facts dt { font-weight: 600; }
+.facts strong { display: block; color: var(--accent); font-size: 1.6rem; letter-spacing: -0.025em; line-height: 1.3; }
+.proof { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 64px; align-items: center; margin: 16px 0 40px; }
+.proof p { margin: 0 0 12px; font-size: 1.12rem; }
+.dots { margin: 0; }
+.dots div { display: grid; grid-template-columns: 4em minmax(0, 1fr); align-items: center; padding-block: 8px; }
+.dots dt { color: var(--soft); }
+.dots dd { display: flex; align-items: center; gap: 18px; margin: 0; font-size: 1.25rem; font-weight: 600; }
+.dots .row { display: flex; gap: clamp(5px, 1.6vw, 10px); }
+.dots i { width: clamp(16px, 5vw, 26px); aspect-ratio: 1; border: 2px solid var(--soft); border-radius: 50%; }
+.dots .on { background: var(--accent); border-color: var(--accent); }
 .facts dd { margin: 2px 0 0; color: var(--soft); }
 .history { padding-bottom: 0; }
 .roles { list-style: none; padding: 0; margin: -3px 0 14px; }
@@ -160,8 +170,16 @@ figcaption { color: var(--soft); font-size: 0.94rem; margin-top: 10px; }
 .foot ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 26px; padding: 0; margin: 0; }
 .foot li a { display: inline-block; padding-block: 9px; }
 
+@media (min-width: 1200px) {
+  /* Skills sit beside the introduction and numbers, so the first result shows without scrolling. */
+  .opening { display: grid; grid-template-columns: minmax(0, 1fr) max-content; column-gap: 28px; }
+  .opening h1, .opening .actions, .opening .cue { grid-column: 1 / -1; }
+  .opening .skills { grid-area: 2 / 2 / span 2; padding-left: 28px; border-left: 1px solid var(--line); margin-top: 28px; }
+  .hero .stack-title { margin-top: 0; }
+  .numbers { gap: 20px 28px; }
+}
 @media (max-width: 800px) {
-  .facts, .feature, .rows > li, .about { grid-template-columns: minmax(0, 1fr); }
+  .proof, .facts, .feature, .rows > li, .about { grid-template-columns: minmax(0, 1fr); }
   .about img { max-width: 140px; }
   /* Company and dates share the first line, with the role under them. */
   .history .rows > li { grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; }
@@ -182,6 +200,7 @@ figcaption { color: var(--soft); font-size: 0.94rem; margin-top: 10px; }
   .numbers dd { font-size: clamp(1.35rem, 6.9vw, 1.75rem); }
   .hero .stack-title { margin-top: var(--gap); }
   .stack { font-size: 0.94rem; }
+  .stack div { grid-template-columns: 4.5em minmax(0, 1fr); }
   .hero .actions { margin-top: var(--gap); }
   .cue { margin-top: 14px; }
   .hero #checks { margin-top: 0; }

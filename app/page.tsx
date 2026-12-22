@@ -41,17 +41,19 @@ export default function Home() {
           </p>
           <dl className="numbers">
             <div><dt>years, 5 at Super.com</dt><dd>10+</dd></div>
-            <div><dt>engineers led</dt><dd>4+</dd></div>
+            <div><dt>engineers I lead now</dt><dd>4+</dd></div>
             <div><dt><a href="https://www.super.com/guides/about/">Super.com users</a></dt><dd>30M+</dd></div>
             <div><dt><a href="https://thelogic.co/briefing/super-com-lands-us65m-financing-at-us1-2b-valuation-for-savings-app/">Super.com revenue, 2025</a></dt><dd>US$200M+</dd></div>
           </dl>
-          <h2 className="stack-title">Skills</h2>
-          <dl className="stack">
-            <div><dt>AI</dt><dd>AI agents, LLM evals, MCP</dd></div>
-            <div><dt>Product</dt><dd>TypeScript, React, A/B testing</dd></div>
-            <div><dt>Backend</dt><dd>Python, FastAPI, Postgres</dd></div>
-            <div><dt>Platform</dt><dd>AWS, Kubernetes, Docker</dd></div>
-          </dl>
+          <div className="skills">
+            <h2 className="stack-title">Skills</h2>
+            <dl className="stack">
+              <div><dt>AI</dt><dd>AI agents, LLM evals, MCP</dd></div>
+              <div><dt>Product</dt><dd>TypeScript, React, A/B testing</dd></div>
+              <div><dt>Backend</dt><dd>Python, FastAPI, Postgres, Kafka</dd></div>
+              <div><dt>Platform</dt><dd>AWS, Kubernetes, Docker</dd></div>
+            </dl>
+          </div>
           <p className="actions">
             <a className="button quiet" href={site.linkedin}>LinkedIn</a>
             <a href={site.github}>GitHub</a>
@@ -59,18 +61,35 @@ export default function Home() {
           <p className="cue"><a href="#checks">See how I check AI’s work</a></p>
         </div>
         <h2 id="checks">How I check AI’s work</h2>
+        <div className="proof">
+          <div>
+            <p>
+              The AI audience in Rehearsal Room, my practice app for presentations, kept interrupting
+              before the talk had really started. I scored it on test cases, changed its
+              instructions, then tried it on eight new openings.
+            </p>
+            <p><Link href="/works/rehearsal-room">How I tested it</Link></p>
+          </div>
+          <figure>
+            <dl className="dots">
+              <Dots label="Before" right={5} />
+              <Dots label="After" right={8} />
+            </dl>
+            <figcaption>Each dot is the start of a talk. Filled means the audience was right to speak or stay quiet. Same score in all three runs.</figcaption>
+          </figure>
+        </div>
         <dl className="facts">
           <div>
-            <dt>Checks before every release</dt>
-            <dd>An AI agent rebuilt <Link href="/works/this-site">this site</Link>. A script stops a change from going live if it has broken internal links, missing alt text or leftover drafts.</dd>
+            <dt><strong>30</strong> test moments</dt>
+            <dd>Each goes through the app’s real prompt and code. Code checks the rules, and a second AI model judges the wording.</dd>
           </div>
           <div>
-            <dt>Test runs without people</dt>
-            <dd><Link href="/works/rehearsal-room">Rehearsal Room</Link> can run a whole AI meeting on its own and record what happened, so problems show up before a person tries it.</dd>
+            <dt><strong>8 of 8</strong> bad lines caught</dt>
+            <dd>Eight bad lines were planted to test that second model. It failed all of them and passed the seven real ones.</dd>
           </div>
           <div>
-            <dt>Rules with failed examples</dt>
-            <dd>For <Link href="/works/impostor-word-game">Impostor</Link>, I wrote down what makes a hint fair, with bad examples and the reason each one fails.</dd>
+            <dt><strong>5 of 5</strong> breaks caught</dt>
+            <dd>An AI agent rebuilt <Link href="/works/this-site">this site</Link>. It was broken on purpose in five ways, and the automatic checks caught them all.</dd>
           </div>
         </dl>
       </section>
@@ -150,6 +169,20 @@ export default function Home() {
         <p><Link href="/works">All work</Link>, including projects from before coding agents.</p>
       </section>
     </>
+  );
+}
+
+function Dots({ label, right }: { label: string; right: number }) {
+  return (
+    <div>
+      <dt>{label}</dt>
+      <dd>
+        <span className="row" aria-hidden="true">
+          {Array.from({ length: 8 }, (_, i) => <i key={i} className={i < right ? "on" : undefined} />)}
+        </span>
+        {right} of 8
+      </dd>
+    </div>
   );
 }
 
