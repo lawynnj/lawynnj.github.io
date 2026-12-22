@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/3m1ey3ae31zl2.js"
-3:"/_next/static/chunks/2oxeplpb25d_n.js"
+3:"/_next/static/chunks/0s42qy9u-bwwz.js"
 4:I[22016,["$2","$3"],""]
 5:I[39756,["$2"],"default"]
 6:I[37457,["$2"],"default"]
@@ -10,13 +10,20 @@ f:I[55127,["$2","$3"],"SiteCompare"]
 17:"MetadataBoundary"
 18:I[97367,["$2"],"$17"]
 19:"$Sreact.suspense"
-1a:I[27201,["$2"],"IconMark"]
-:HL["/_next/static/chunks/1xonydp-i_z63.css","style"]
+:HL["/_next/static/chunks/21_z-hommj93o.css","style"]
 8:X
 b:X
 b:C
-10:T8cd,<h2>The brief</h2>
+10:Td8b,<h2>The brief</h2>
 <p>The request was two short paragraphs: make the portfolio modern, start from my old projects, and show recruiters how I work with AI. One rule mattered more than the design: don&#39;t invent anything. No made-up projects, job titles or numbers. Where a fact was missing, the agent had to ask me or leave it out.</p>
+<h2>What I decided</h2>
+<p>The agent wrote the code and drafted the words. These calls were mine:</p>
+<ul>
+<li><strong>What comes first.</strong> My role, what my team owns and four numbers. I chose the numbers, and the company figures link to public sources.</li>
+<li><strong>What to take off the first screen.</strong> I removed anything that made it loud, including a project picture that made no sense without context.</li>
+<li><strong>How it feels.</strong> Quiet colours and no animation.</li>
+<li><strong>What goes public.</strong> I decided which projects the agent could read and which could appear here. I look at changes on my own machine first, and nothing goes live until I merge it.</li>
+</ul>
 <h2>What it found in the old repo</h2>
 <ul>
 <li><strong>One case study loaded 13 MB of photos.</strong> Its three sketches are now under 0.3 MB in total.</li>
@@ -24,32 +31,37 @@ b:C
 <li><strong>Deploys ran on a Travis CI setup from 2021.</strong> GitHub Actions now builds, checks and publishes the site.</li>
 </ul>
 <h2>Checks, so I don&#39;t have to take its word</h2>
-<p>An agent will tell you the work is finished. I would rather have a script say so. Every pull request builds the site and then runs <a href="https://github.com/lawynnj/lawynnj.github.io/blob/master/scripts/check-site.mjs">one short check</a> over the finished pages. It fails if:</p>
+<p>An agent will tell you the work is finished. I would rather have a script say so. Every pull request builds the site and then runs two checks. <a href="https://github.com/lawynnj/lawynnj.github.io/blob/master/scripts/check-site.mjs">The first</a> reads the finished pages and fails if:</p>
 <ul>
 <li>an internal link or image points at nothing,</li>
 <li>a page is missing its title, description or main heading, or an image has no alt text,</li>
 <li>a published image still has metadata embedded in it,</li>
-<li>a case study marked as a draft made it into the build.</li>
+<li>a case study marked as a draft made it into the build,</li>
+<li>a placeholder is still waiting to be filled in.</li>
 </ul>
-<p>The agent tested the check too, by breaking the site on purpose: a deleted image, an untouched photo and a published draft. It caught all three. When something slips through once, the fix is a check, not a reminder to be careful.</p>
+<p><a href="https://github.com/lawynnj/lawynnj.github.io/blob/master/scripts/check-browser.mjs">The second</a> opens every page in a real browser at three widths, in light and dark mode. It fails on an accessibility problem, or if a page scrolls sideways.</p>
+<p>The agent tested the checks too, by breaking the site on purpose: a deleted image, an untouched photo, a published draft, text too faint to read and a box too wide for a phone. They caught all five. When something slips through once, the fix is a check, not a reminder to be careful.</p>
 <h2>What it got wrong</h2>
-<p>The first version looked finished on a laptop. On a phone-sized screen the tilted cards on the home page pushed the whole page 24 pixels too wide, and the list of projects skipped a heading level, which matters to people using a screen reader. A browser test at both sizes and an accessibility scan found the two problems before I saw the page.</p>
-<h2>What stayed with me</h2>
-<p>The agent chose the layout, wrote the code and drafted the words. I set the goal, decided which projects it could read and what could be made public, and nothing goes live until I merge it.</p>
+<p>The first version looked finished on a laptop. On a phone-sized screen the tilted cards on the home page pushed the whole page 24 pixels too wide, and the list of projects skipped a heading level, which matters to people using a screen reader. A browser test at both sizes and an accessibility scan found the two problems before I saw the page. Those tests are now the second check.</p>
+<p>No check caught the other problem, which was taste. That version was bright yellow, in a chunky typeface, with two big playing cards beside the introduction. I found it too showy and asked for something cleaner. Later I asked for the most important facts to come first, because they were buried in sentences.</p>
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"This site, rebuilt by an agent"}],["$","p",null,{"className":"lead","children":"My portfolio hadn't changed since 2021. I gave Claude Code the goal and the old repo, and it did the rebuild. The rules it worked under, and what it got wrong or found on the way, are here."}],["$","p",null,{"className":"meta","children":["December 2026",". ","Claude Code, Next.js, TypeScript, GitHub Actions","."]}],["$","p",null,{"className":"actions","children":["$undefined",["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Code"}]]}]]}],["$","$Lf",null,{}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$10"}}],"$L11"]}],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
 c:[["children",{"s":{"n":"slug","t":"d","k":"this-site","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
 9:[["children",{"s":"works","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xonydp-i_z63.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"bCM7ga_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L4",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L4",null,{"href":"/works","children":"Work"}],["$","$L4",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved when the site was rebuilt. ",["$","$L4",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffd02e"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"This site, rebuilt by an agent | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"My portfolio hadn't changed since 2021. I gave Claude Code the goal and the old repo, and it did the rebuild. The rules it worked under, and what it got wrong or found on the way, are here."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/this-site"}],["$","meta","3",{"property":"og:title","content":"Lawynn Jana, software engineer"}],["$","meta","4",{"property":"og:description","content":"Lawynn Jana is a full-stack software engineer in Toronto who builds with AI. Case studies with the prompts, the checks and the mistakes left in."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, software engineer"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Lawynn Jana, software engineer"}],["$","meta","14",{"name":"twitter:description","content":"Lawynn Jana is a full-stack software engineer in Toronto who builds with AI. Case studies with the prompts, the checks and the mistakes left in."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, software engineer"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L1a","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"jIlK5A6g_5pnFQd32Ethl"}
-1d:I[97367,["$2"],"OutletBoundary"]
-11:["$","p",null,{"children":["$","$L4",null,{"href":"/works","children":"All work"}]}]
-12:["$","script","script-0",{"src":"/_next/static/chunks/2oxeplpb25d_n.js","async":true}]
-13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/21_z-hommj93o.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"-nsehW_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L4",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L4",null,{"href":"/works","children":"Work"}],["$","$L4",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved when the site was rebuilt. ",["$","$L4",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1e2023","media":"(prefers-color-scheme: dark)"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"This site, rebuilt by an agent | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"My portfolio hadn't changed since 2021. I gave Claude Code the goal and the old repo, and it did the rebuild. The rules it worked under, and what it got wrong or found on the way, are here."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/this-site"}],["$","meta","3",{"property":"og:title","content":"This site, rebuilt by an agent | Lawynn Jana"}],["$","meta","4",{"property":"og:description","content":"My portfolio hadn't changed since 2021. I gave Claude Code the goal and the old repo, and it did the rebuild. The rules it worked under, and what it got wrong or found on the way, are here."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io/works/this-site"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"This site, rebuilt by an agent | Lawynn Jana"}],["$","meta","14",{"name":"twitter:description","content":"My portfolio hadn't changed since 2021. I gave Claude Code the goal and the old repo, and it did the rebuild. The rules it worked under, and what it got wrong or found on the way, are here."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico"}],"$L1a","$L1b"]}]}],null]}],"$L1c"]}],"p":"$@1d","v":null,"s":"$8"}},"u":"$@1e","b":"DC_ydWp0hUyowm07oleZy"}
+1f:I[97367,["$2"],"OutletBoundary"]
+21:I[27201,["$2"],"IconMark"]
+11:["$","p",null,{"className":"actions","children":["$","$L4",null,{"href":"/works","children":"All work"}]}]
+12:["$","script","script-0",{"src":"/_next/static/chunks/0s42qy9u-bwwz.js","async":true}]
+13:["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1a:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+1b:["$","$L21","21",{}]
+1c:["$","meta",null,{"name":"next-size-adjust","content":""}]
 8:300
-1e:null
-1c:true
+20:null
+1e:true
 8:C
 d:"$undefined"
 a:"$undefined"
 7:"$undefined"
-1b:"$undefined"
+1d:"$undefined"
 14:"$undefined"

@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/1xonydp-i_z63.css","style"]
-:HL["/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/21_z-hommj93o.css","style"]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/lawynn-jana.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
-0:{"b":"jIlK5A6g_5pnFQd32Ethl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DC_ydWp0hUyowm07oleZy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
