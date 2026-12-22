@@ -2,11 +2,12 @@
 slug: impostor-word-game
 title: "Impostor: teaching a model to write fair hints"
 date: "2025-11"
-order: 1
+order: 2
 kind: ai
 summary: "A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."
 stack: [React, Vite, Tailwind CSS, Framer Motion, PWA, Prompt design]
 demo: "https://lawynnj.github.io/impostor-word-game/"
+demoLabel: "Play it"
 source: "https://github.com/lawynnj/impostor-word-game"
 ---
 

@@ -11,11 +11,12 @@ export type Work = {
   /** YYYY-MM */
   date: string;
   summary: string;
-  /** "ai" projects lead the home page, "earlier" ones follow. */
+  /** "ai" projects lead the home page, "earlier" ones are only listed on /works. */
   kind: "ai" | "earlier";
   order: number;
   stack: string[];
   demo?: string;
+  demoLabel: string;
   source?: string;
   html: string;
 };
@@ -36,6 +37,7 @@ export function getWork(): Work[] {
       order: data.order ?? 99,
       stack: data.stack ?? [],
       demo: data.demo,
+      demoLabel: data.demoLabel ?? "Try it",
       source: data.source,
       html: marked.parse(content, { async: false }),
     }))

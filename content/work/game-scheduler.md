@@ -4,7 +4,7 @@ title: Poker game scheduler
 date: "2021-01"
 order: 10
 kind: earlier
-summary: "Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. My first event-driven system on AWS."
+summary: "Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."
 stack: [TypeScript, React, GraphQL, AWS Lambda, DynamoDB, SNS]
 source: "https://github.com/lawynnj/game-scheduler"
 ---

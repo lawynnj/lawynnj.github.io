@@ -29,7 +29,7 @@ export function SiteCompare() {
     <figure>
       <Compare
         before={{ src: "/images/work/this-site/before.webp", alt: "The 2021 site: white text and two project icons on black" }}
-        after={{ src: "/images/work/this-site/after.webp", alt: "The 2026 site: a yellow page with two playing cards" }}
+        after={{ src: "/images/work/this-site/after.webp", alt: "The 2026 site: a short introduction above four key numbers" }}
       />
       <figcaption>2021 on the left, 2026 on the right. Drag to compare.</figcaption>
     </figure>

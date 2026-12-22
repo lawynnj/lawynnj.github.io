@@ -30,6 +30,8 @@ for (const page of pages) {
   const headings = html.match(/<h1\b/g)?.length ?? 0;
   if (headings !== 1) problems.push(`${name}: ${headings} h1 elements, expected 1`);
 
+  if (/<mark\b/.test(html)) problems.push(`${name}: placeholder still to fill in`);
+
   for (const tag of html.match(/<img\b[^>]*>/g) ?? [])
     if (!attr(tag, "alt")) problems.push(`${name}: image without alt text: ${attr(tag, "src")}`);
 
