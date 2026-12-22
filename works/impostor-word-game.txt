@@ -1,0 +1,80 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:"/_next/static/chunks/2oxeplpb25d_n.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/1xonydp-i_z63.css","style"]
+:HL["/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/_next/static/chunks/2oxeplpb25d_n.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"impostor-word-game","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"works","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","works","impostor-word-game"],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xonydp-i_z63.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"bCM7ga_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L4",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L4",null,{"href":"/works","children":"Work"}],["$","$L4",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved when the site was rebuilt. ",["$","$L4",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xonydp-i_z63.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"jIlK5A6g_5pnFQd32Ethl"}
+8:C
+16:Tb9a,<p>Everyone gets the same secret word except one player, the impostor, who only gets a hint. You go around the table describing the word without giving it away, then vote on who was bluffing.</p>
+<h2>The problem is the hint</h2>
+<p>If the word is <em>Apple</em> and the hint is <em>Red fruit</em>, the impostor knows the answer. If the hint is <em>Food</em>, they have nothing to say. Either way the round is over before it starts, and a language model asked for &quot;word pairs with hints&quot; will happily write both.</p>
+<p>So the <a href="https://github.com/lawynnj/impostor-word-game/blob/main/prompts/word_pair_generator_prompt.md">prompt</a> explains the game first, then what a hint is for, and then gives one rule the model can apply to any word:</p>
+<blockquote>
+<p>The hint should be a sub-category or a shared attribute. It should narrow down the possibilities, but still apply to multiple things.</p>
+</blockquote>
+<p>It backs the rule with failures as well as successes, each with the reason:</p>
+<table>
+<thead>
+<tr>
+<th>Secret word</th>
+<th>Hint</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Apple</td>
+<td>Food</td>
+<td>Useless, same as the category</td>
+</tr>
+<tr>
+<td>Apple</td>
+<td>Red fruit</td>
+<td>Too specific</td>
+</tr>
+<tr>
+<td>Apple</td>
+<td>Fruit</td>
+<td>Good, could be a banana or an orange</td>
+</tr>
+<tr>
+<td>Harry Potter</td>
+<td>Boy wizard</td>
+<td>Too specific</td>
+</tr>
+<tr>
+<td>Harry Potter</td>
+<td>Fantasy film</td>
+<td>Good, could be Lord of the Rings</td>
+</tr>
+</tbody></table>
+<p>The model returns JSON in the shape the game already reads, so a reviewed batch can go straight into the deck.</p>
+<h2>One rule didn&#39;t fit every category</h2>
+<p>For NBA players the general rule isn&#39;t enough. &quot;Guard&quot; is technically a shared attribute, and it&#39;s a dull hint. That category has <a href="https://github.com/lawynnj/impostor-word-game/blob/main/prompts/nba_word_pair_generator_prompt.md">its own prompt</a>, which asks for awards, draft status and achievements, limits the players to ones casual fans know, and rules out bare positions. <em>Ja Morant</em> becomes <em>Rookie of the Year</em>, which could be half a dozen people.</p>
+<h2>What it is today</h2>
+<ul>
+<li>159 cards in 7 categories, for 3 to 12 players on one phone.</li>
+<li>It installs to the home screen as a progressive web app and works offline.</li>
+<li>There is no model running in the game. The deck is written ahead of time and checked in, so a round costs nothing and never waits.</li>
+</ul>
+<h2>What I&#39;d fix next</h2>
+<p>Some of the first cards, from before the prompt existed, break its rule: <em>Pizza</em> still has the hint <em>Food</em>. A hint that repeats its category is easy to catch in code, so that check belongs in the build. After that comes online play with a game code, which is already <a href="https://github.com/lawynnj/impostor-word-game/blob/main/impostor-game-reqs.md">written up as requirements</a>.</p>
+b:["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"Impostor: teaching a model to write fair hints"}],["$","p",null,{"className":"lead","children":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","p",null,{"className":"meta","children":["November 2025",". ","React, Vite, Tailwind CSS, Framer Motion, PWA, Prompt design","."]}],["$","p",null,{"className":"actions","children":[["$","a",null,{"className":"button","href":"https://lawynnj.github.io/impostor-word-game/","children":"Try it"}],["$","a",null,{"href":"https://github.com/lawynnj/impostor-word-game","children":"Code"}]]}]]}],false,["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$16"}}],"$L17"]}]
+17:["$","p",null,{"children":["$","$L4",null,{"href":"/works","children":"All work"}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffd02e"}]]
+18:I[27201,["$2"],"IconMark"]
+e:null
+14:[["$","title","0",{"children":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/impostor-word-game"}],["$","meta","3",{"property":"og:title","content":"Lawynn Jana, software engineer"}],["$","meta","4",{"property":"og:description","content":"Lawynn Jana is a full-stack software engineer in Toronto who builds with AI. Case studies with the prompts, the checks and the mistakes left in."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, software engineer"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Lawynn Jana, software engineer"}],["$","meta","14",{"name":"twitter:description","content":"Lawynn Jana is a full-stack software engineer in Toronto who builds with AI. Case studies with the prompts, the checks and the mistakes left in."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, software engineer"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L18","21",{}]]
