@@ -1,20 +1,19 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/3m1ey3ae31zl2.js"
-3:"/_next/static/chunks/0s42qy9u-bwwz.js"
-4:I[22016,["$2","$3"],""]
-5:I[39756,["$2"],"default"]
-6:I[37457,["$2"],"default"]
-14:"ViewportBoundary"
+3:I[22016,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
 15:I[97367,["$2"],"$14"]
-16:"MetadataBoundary"
-17:I[97367,["$2"],"$16"]
-18:"$Sreact.suspense"
-19:I[27201,["$2"],"IconMark"]
-:HL["/_next/static/chunks/05bg5t10efu17.css","style"]
-8:X
-b:X
-b:C
-f:T7d5,<h2>The problem</h2>
+16:"$Sreact.suspense"
+17:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2b2vwcm--ag10.css","style"]
+7:X
+a:X
+a:C
+e:T7d5,<h2>The problem</h2>
 <p>A few friends and I started playing poker regularly and scheduled every game in an Instagram chat. As the organizer I would post dates, times and buy-ins, count the likes, announce the winner and send reminders through the week.</p>
 <p>Most polling apps that covered this wanted a paid subscription, and we needed very little. I had also been keen to learn about microservices, so I built it.</p>
 <h2>What it does</h2>
@@ -33,20 +32,19 @@ f:T7d5,<h2>The problem</h2>
 <img src="/images/work/game-scheduler/sketch-2.webp" alt="Second paper sketch of the app's screens" width="900" height="1200">
 <img src="/images/work/game-scheduler/sketch-3.webp" alt="Third paper sketch of the app's screens" width="900" height="1200">
 </div>
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"Poker game scheduler"}],["$","p",null,{"className":"lead","children":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","p",null,{"className":"meta","children":["January 2021",". ","TypeScript, React, GraphQL, AWS Lambda, DynamoDB, SNS","."]}],["$","p",null,{"className":"actions","children":["$undefined",["$","a",null,{"href":"https://github.com/lawynnj/game-scheduler","children":"Code"}]]}]]}],false,["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$f"}}],"$L10"]}],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
-c:[["children",{"s":{"n":"slug","t":"d","k":"game-scheduler","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
-9:[["children",{"s":"works","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/05bg5t10efu17.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"-nsehW_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L4",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L4",null,{"href":"/works","children":"Work"}],["$","$L4",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved when the site was rebuilt. ",["$","$L4",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1e2023","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Poker game scheduler | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/game-scheduler"}],["$","meta","3",{"property":"og:title","content":"Poker game scheduler | Lawynn Jana"}],["$","meta","4",{"property":"og:description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io/works/game-scheduler"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Poker game scheduler | Lawynn Jana"}],["$","meta","14",{"name":"twitter:description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"DPrx7_50QlDPG-xa9VLBu"}
-1c:I[97367,["$2"],"OutletBoundary"]
-10:["$","p",null,{"className":"actions","children":["$","$L4",null,{"href":"/works","children":"All work"}]}]
-11:["$","script","script-0",{"src":"/_next/static/chunks/0s42qy9u-bwwz.js","async":true}]
-12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
-8:300
-1d:null
-1b:true
-8:C
-d:"$undefined"
-a:"$undefined"
-7:"$undefined"
-1a:"$undefined"
-13:"$undefined"
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"Poker game scheduler"}],["$","p",null,{"className":"lead","children":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","p",null,{"className":"meta","children":["January 2021",". ","TypeScript, React, GraphQL, AWS Lambda, DynamoDB, SNS","."]}],["$","p",null,{"className":"actions","children":["$undefined",["$","a",null,{"href":"https://github.com/lawynnj/game-scheduler","children":"Code"}]]}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$e"}}],"$Lf"]}],null,"$L10"]}],"p":"$@11","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"game-scheduler","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"works","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2b2vwcm--ag10.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"-nsehW_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L3",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L3",null,{"href":"/works","children":"Work"}],["$","$L3",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved. ",["$","$L3",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1e2023","media":"(prefers-color-scheme: dark)"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Poker game scheduler | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/game-scheduler"}],["$","meta","3",{"property":"og:title","content":"Poker game scheduler | Lawynn Jana"}],["$","meta","4",{"property":"og:description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io/works/game-scheduler"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Poker game scheduler | Lawynn Jana"}],["$","meta","14",{"name":"twitter:description","content":"Friends vote on a date, time and buy-in, and everyone gets an email when it's settled and again on game day. An event-driven system on AWS."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/favicon.ico"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L17","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$7"}},"u":"$@19","b":"n51OcHrHdvI-G0AUCC3i9"}
+1a:I[97367,["$2"],"OutletBoundary"]
+f:["$","p",null,{"className":"actions","children":["$","$L3",null,{"href":"/works","children":"All work"}]}]
+10:["$","$L1a",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+7:300
+1b:null
+19:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+18:"$undefined"
+11:"$undefined"

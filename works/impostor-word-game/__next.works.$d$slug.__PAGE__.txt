@@ -1,19 +1,18 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/3m1ey3ae31zl2.js"
-3:"/_next/static/chunks/0s42qy9u-bwwz.js"
-4:I[22016,["$2","$3"],""]
-5:I[39756,["$2"],"default"]
-6:I[37457,["$2"],"default"]
-14:"ViewportBoundary"
+3:I[22016,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
 15:I[97367,["$2"],"$14"]
-16:"MetadataBoundary"
-17:I[97367,["$2"],"$16"]
-18:"$Sreact.suspense"
-:HL["/_next/static/chunks/05bg5t10efu17.css","style"]
-8:X
-b:X
-b:C
-f:Tb9a,<p>Everyone gets the same secret word except one player, the impostor, who only gets a hint. You go around the table describing the word without giving it away, then vote on who was bluffing.</p>
+16:"$Sreact.suspense"
+:HL["/_next/static/chunks/2b2vwcm--ag10.css","style"]
+7:X
+a:X
+a:C
+e:Tb9a,<p>Everyone gets the same secret word except one player, the impostor, who only gets a hint. You go around the table describing the word without giving it away, then vote on who was bluffing.</p>
 <h2>The problem is the hint</h2>
 <p>If the word is <em>Apple</em> and the hint is <em>Red fruit</em>, the impostor knows the answer. If the hint is <em>Food</em>, they have nothing to say. Either way the round is over before it starts, and a language model asked for &quot;word pairs with hints&quot; will happily write both.</p>
 <p>So the <a href="https://github.com/lawynnj/impostor-word-game/blob/main/prompts/word_pair_generator_prompt.md">prompt</a> explains the game first, then what a hint is for, and then gives one rule the model can apply to any word:</p>
@@ -66,26 +65,24 @@ f:Tb9a,<p>Everyone gets the same secret word except one player, the impostor, wh
 </ul>
 <h2>What I&#39;d fix next</h2>
 <p>Some of the first cards, from before the prompt existed, break its rule: <em>Pizza</em> still has the hint <em>Food</em>. A hint that repeats its category is easy to catch in code, so that check belongs in the build. After that comes online play with a game code, which is already <a href="https://github.com/lawynnj/impostor-word-game/blob/main/impostor-game-reqs.md">written up as requirements</a>.</p>
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"Impostor: teaching a model to write fair hints"}],["$","p",null,{"className":"lead","children":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","p",null,{"className":"meta","children":["November 2025",". ","React, Vite, Tailwind CSS, Framer Motion, PWA, Prompt design","."]}],["$","p",null,{"className":"actions","children":[["$","a",null,{"className":"button","href":"https://lawynnj.github.io/impostor-word-game/","children":"Play it"}],["$","a",null,{"href":"https://github.com/lawynnj/impostor-word-game","children":"Code"}]]}]]}],false,["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$f"}}],"$L10"]}],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
-c:[["children",{"s":{"n":"slug","t":"d","k":"impostor-word-game","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
-9:[["children",{"s":"works","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/05bg5t10efu17.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"-nsehW_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L4",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L4",null,{"href":"/works","children":"Work"}],["$","$L4",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved when the site was rebuilt. ",["$","$L4",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1e2023","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/impostor-word-game"}],["$","meta","3",{"property":"og:title","content":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","4",{"property":"og:description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io/works/impostor-word-game"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","14",{"name":"twitter:description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],"$L19","$L1a","$L1b","$L1c"]}]}],null]}],"$L1d"]}],"p":"$@1e","v":null,"s":"$8"}},"u":"$@1f","b":"DPrx7_50QlDPG-xa9VLBu"}
-20:I[97367,["$2"],"OutletBoundary"]
-22:I[27201,["$2"],"IconMark"]
-10:["$","p",null,{"className":"actions","children":["$","$L4",null,{"href":"/works","children":"All work"}]}]
-11:["$","script","script-0",{"src":"/_next/static/chunks/0s42qy9u-bwwz.js","async":true}]
-12:["$","$L20",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
-19:["$","meta","18",{"name":"twitter:image:height","content":"630"}]
-1a:["$","link","19",{"rel":"icon","href":"/favicon.ico"}]
-1b:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
-1c:["$","$L22","21",{}]
-1d:["$","meta",null,{"name":"next-size-adjust","content":""}]
-8:300
-21:null
-1f:true
-8:C
-d:"$undefined"
-a:"$undefined"
-7:"$undefined"
-1e:"$undefined"
-13:"$undefined"
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"band study","children":[["$","header",null,{"children":[["$","h1",null,{"children":"Impostor: teaching a model to write fair hints"}],["$","p",null,{"className":"lead","children":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","p",null,{"className":"meta","children":["November 2025",". ","React, Vite, Tailwind CSS, Framer Motion, PWA, Prompt design","."]}],["$","p",null,{"className":"actions","children":[["$","a",null,{"className":"button","href":"https://lawynnj.github.io/impostor-word-game/","children":"Play it"}],["$","a",null,{"href":"https://github.com/lawynnj/impostor-word-game","children":"Code"}]]}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$e"}}],"$Lf"]}],null,"$L10"]}],"p":"$@11","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"impostor-word-game","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"works","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2b2vwcm--ag10.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"-nsehW_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top band","children":[["$","$L3",null,{"className":"name","href":"/","children":"Lawynn Jana"}],["$","nav",null,{"aria-label":"Main","children":[["$","$L3",null,{"href":"/works","children":"Work"}],["$","$L3",null,{"href":"/about","children":"About"}],["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"Email"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"band","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["It may have moved. ",["$","$L3",null,{"href":"/works","children":"See all work"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"foot band","children":[["$","p",null,{"className":"foot-lead","children":["Hiring someone who ships with AI? ",["$","a",null,{"href":"mailto:jlawynn@gmail.com","children":"jlawynn@gmail.com"}]]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/lawynn-jana-35866797/","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/lawynnj/lawynnj.github.io","children":"Source of this site"}]}]]}]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1e2023","media":"(prefers-color-scheme: dark)"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","1",{"name":"description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","link","2",{"rel":"canonical","href":"https://lawynnj.github.io/works/impostor-word-game"}],["$","meta","3",{"property":"og:title","content":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","4",{"property":"og:description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","meta","5",{"property":"og:url","content":"https://lawynnj.github.io/works/impostor-word-game"}],["$","meta","6",{"property":"og:site_name","content":"Lawynn Jana"}],["$","meta","7",{"property":"og:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Impostor: teaching a model to write fair hints | Lawynn Jana"}],["$","meta","14",{"name":"twitter:description","content":"A pass-the-phone party game. The code was the easy part. The game only works if every hint is vague enough to be fair and specific enough to bluff with, so I wrote that judgment down as a prompt."}],["$","meta","15",{"name":"twitter:image","content":"https://lawynnj.github.io/images/og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Lawynn Jana, senior software engineer and tech lead"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],"$L17","$L18","$L19"]}]}],null]}],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}},"u":"$@1c","b":"n51OcHrHdvI-G0AUCC3i9"}
+1d:I[97367,["$2"],"OutletBoundary"]
+1f:I[27201,["$2"],"IconMark"]
+f:["$","p",null,{"className":"actions","children":["$","$L3",null,{"href":"/works","children":"All work"}]}]
+10:["$","$L1d",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+17:["$","link","19",{"rel":"icon","href":"/favicon.ico"}]
+18:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+19:["$","$L1f","21",{}]
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+1e:null
+1c:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+1b:"$undefined"
+11:"$undefined"
