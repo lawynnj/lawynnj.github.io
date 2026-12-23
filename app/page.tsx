@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { SiteCompare } from "@/components/compare";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import { getWork } from "@/lib/work";
@@ -87,10 +86,6 @@ export default function Home() {
             <dt><strong>8 of 8</strong> bad lines caught</dt>
             <dd>Eight bad lines were planted to test that second model. It failed all of them and passed the seven real ones.</dd>
           </div>
-          <div>
-            <dt><strong>5 of 5</strong> breaks caught</dt>
-            <dd>An AI agent rebuilt <Link href="/works/this-site">this site</Link>. It was broken on purpose in five ways, and the automatic checks caught them all.</dd>
-          </div>
         </dl>
       </section>
 
@@ -158,7 +153,7 @@ export default function Home() {
               <p>{item.summary}</p>
               <p className="meta">{item.stack.join(", ")}</p>
               <p className="actions">
-                <Link className="button" href={`/works/${item.slug}`} aria-label={`Read the case study: ${item.title}`}>Read the case study</Link>
+                <Link className="button" href={`/works/${item.slug}`} aria-label={`How I built it: ${item.title}`}>How I built it</Link>
                 {item.demo && <a className="button quiet" href={item.demo}>{item.demoLabel}</a>}
                 {item.source && <a href={item.source} aria-label={`Code for ${item.title}`}>Code</a>}
               </p>
@@ -187,7 +182,6 @@ function Dots({ label, right }: { label: string; right: number }) {
 }
 
 function FeatureArt({ slug }: { slug: string }) {
-  if (slug === "this-site") return <SiteCompare />;
   if (slug === "rehearsal-room")
     return (
       <div className="window">

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SiteCompare } from "@/components/compare";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDate, getWork } from "@/lib/work";
 
@@ -23,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({ title, description: summary, path: `/works/${slug}` });
 }
 
-export default async function CaseStudy({ params }: Props) {
+export default async function Project({ params }: Props) {
   const item = await find(params);
 
   return (
@@ -37,7 +36,6 @@ export default async function CaseStudy({ params }: Props) {
           {item.source && <a href={item.source}>Code</a>}
         </p>
       </header>
-      {item.slug === "this-site" && <SiteCompare />}
       <div className="prose" dangerouslySetInnerHTML={{ __html: item.html }} />
       <p className="actions"><Link href="/works">All work</Link></p>
     </article>

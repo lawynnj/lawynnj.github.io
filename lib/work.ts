@@ -21,7 +21,7 @@ export type Work = {
   html: string;
 };
 
-/** Every published case study. Files marked `draft: true` only show in `next dev`. */
+/** Every published project. Files marked `draft: true` only show in `next dev`. */
 export function getWork(): Work[] {
   return fs
     .readdirSync(DIR)
